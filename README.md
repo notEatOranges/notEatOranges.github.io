@@ -21,7 +21,7 @@
 误删恢复手册：
 
 1. GitHub → 个人 Settings → Repositories → **Deleted repositories** → 对本仓库点 **Restore**（删除 90 天内可恢复，代码历史原样带回）
-2. 恢复后 **Pages 开关不会自动恢复**：到本仓库 Settings → Pages → Build and deployment → Source 选 **Deploy from a branch** → Branch 选 `main` / `(root)` → Save
+2. Pages 配置一般会随仓库异步恢复（2026-12-04 实测：恢复完 `has_pages` 迟了约 20 分钟才变 true，期间站点全 404，别慌）；如果等了十几分钟还是 404，到本仓库 Settings → Pages 检查，没开就手动选 **Deploy from a branch** → `main` / `(root)` → Save
 3. 等 DNS/证书生效几分钟，域名下所有页面自动复原（`CNAME` 文件还在仓库里，域名会自动挂回去）
 
 ## 其他
